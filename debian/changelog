@@ -1,3 +1,10 @@
+node-array-differ (3.0.0-4) unstable; urgency=medium
+
+  [ Debian Janitor ]
+  * Apply multi-arch hints. + node-array-differ: Add :any qualifier for nodejs dependency.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Mon, 21 Nov 2022 13:53:53 +0000
+
 node-array-differ (3.0.0-3) unstable; urgency=medium
 
   [ Debian Janitor ]

@@ -16,7 +16,7 @@ Rules-Requires-Root: no
 Package: node-array-differ
 Architecture: all
 Depends: ${misc:Depends}
- , nodejs
+ , nodejs:any
 Multi-Arch: foreign
 Description: Create an array with values present in the first input array
  Create an array with values that are present in the first input array
